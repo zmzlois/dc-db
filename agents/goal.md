@@ -1,6 +1,6 @@
 # Goal
 
-If there is no clear direction on what's the purpose of this repository, always confirm, ask, clarify and upade CLAUDE.md with explicit confirmation. Until we are clear on the product scope, aim to have a clear definition and product scope for different stages for the project.
+If the repository purpose is unclear, investigate the available context and document the established scope in CLAUDE.md. Ask for clarification only when missing information blocks the requested work.
 
 ## Goal
 
